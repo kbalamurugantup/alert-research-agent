@@ -1,0 +1,14 @@
+{
+    "txn_id": "T001",
+    "timestamp": "2025-09-20T08:10:01Z",
+    "amount": 890.00,
+    "currency": "GBP",
+    "account_id": "A456",
+    "customer_id": "U001",
+    "merchant_id": "M123",
+    "merchant_category": "5967",
+    "channel": "ECOM",
+    "device_id": "dvc-001",
+    "device_is_new": true
+  }
+  

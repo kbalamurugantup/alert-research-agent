@@ -1,0 +1,14 @@
+{
+    "txn_id": "OK001",
+    "amount": 22.50,
+    "currency": "GBP",
+    "account_id": "A100",
+    "customer_id": "U100",
+    "merchant_id": "GROC123",
+    "merchant_category": "5411",
+    "channel": "POS",
+    "device_id": "pos-01",
+    "device_is_new": false,
+    "features": { "txn_count_last_5m": 1 }
+  }
+  

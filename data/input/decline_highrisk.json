@@ -1,0 +1,14 @@
+{
+    "txn_id": "DEC001",
+    "amount": 1250.00,
+    "currency": "GBP",
+    "account_id": "A300",
+    "customer_id": "U300",
+    "merchant_id": "WILD999",
+    "merchant_category": "5967",
+    "channel": "ECOM",
+    "device_id": "dvc-999",
+    "device_is_new": true,
+    "features": { "txn_count_last_5m": 9 }
+  }
+  
